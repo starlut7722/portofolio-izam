@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio - Web Developer & Creative Thinker">
+    <title>Portfolio | Ahmad Lutfi</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="starsCanvas"></canvas>
+
+    <!-- NAVBAR -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#home" class="nav-logo"><span class="logo-text">Ahmad<span class="logo-accent">.</span></span></a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                    <li><a href="#galaxy" class="nav-link" data-section="galaxy">Galaxy</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section id="home" class="hero-section">
+            <div class="hero-content fade-in-up">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Ahmad Lutfi</h1>
+                <p class="hero-tagline">Web Developer & Creative Thinker</p>
+                <p class="hero-description">I craft beautiful and functional websites that bring ideas to life.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects →</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <h2 class="section-title fade-in">About Me</h2>
+                <div class="about-content">
+                    <div class="about-image fade-in-left">
+                        <div class="image-wrapper">
+                            <img src="https://via.placeholder.com/300x300" alt="Profile" class="profile-image">
+                            <div class="image-decoration"></div>
+                        </div>
+                    </div>
+                    <div class="about-text fade-in-right">
+                        <h3 class="about-heading">A dedicated developer with passion</h3>
+                        <p class="about-description">I'm a web developer based in Indonesia with over 3 years of experience.</p>
+                        <p class="about-description">When I'm not coding, I love exploring new technologies.</p>
+                        <div class="about-stats">
+                            <div class="stat-item"><span class="stat-number">3+</span><span class="stat-label">Years Exp</span></div>
+                            <div class="stat-item"><span class="stat-number">50+</span><span class="stat-label">Projects</span></div>
+                            <div class="stat-item"><span class="stat-number">20+</span><span class="stat-label">Clients</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <h2 class="section-title fade-in">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card fade-in-up"><div class="skill-icon">⚡</div><h3>HTML5 & CSS3</h3><div class="skill-bar"><div class="skill-progress" style="width:95%"></div></div><span class="skill-percentage">95%</span></div>
+                    <div class="skill-card fade-in-up"><div class="skill-icon">✨</div><h3>JavaScript</h3><div class="skill-bar"><div class="skill-progress" style="width:88%"></div></div><span class="skill-percentage">88%</span></div>
+                    <div class="skill-card fade-in-up"><div class="skill-icon">🚀</div><h3>React.js</h3><div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div><span class="skill-percentage">85%</span></div>
+                    <div class="skill-card fade-in-up"><div class="skill-icon">💻</div><h3>Node.js</h3><div class="skill-bar"><div class="skill-progress" style="width:80%"></div></div><span class="skill-percentage">80%</span></div>
+                    <div class="skill-card fade-in-up"><div class="skill-icon">🎨</div><h3>UI/UX Design</h3><div class="skill-bar"><div class="skill-progress" style="width:78%"></div></div><span class="skill-percentage">78%</span></div>
+                    <div class="skill-card fade-in-up"><div class="skill-icon">🔧</div><h3>Git & GitHub</h3><div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div><span class="skill-percentage">85%</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <h2 class="section-title fade-in">My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card fade-in-up">
+                        <div class="project-image"><img src="https://via.placeholder.com/400x300" alt="P1"><div class="project-overlay"><a href="#" class="btn btn-sm">View Demo</a></div></div>
+                        <div class="project-info"><h3>E-Commerce</h3><p>Modern e-commerce with cart & payment.</p><div class="project-tech"><span class="tech-tag">React</span><span class="tech-tag">Node</span></div></div>
+                    </div>
+                    <div class="project-card fade-in-up">
+                        <div class="project-image"><img src="https://via.placeholder.com/400x300" alt="P2"><div class="project-overlay"><a href="#" class="btn btn-sm">View Demo</a></div></div>
+                        <div class="project-info"><h3>Task Manager</h3><p>Collaborative task app with real-time.</p><div class="project-tech"><span class="tech-tag">Vue</span><span class="tech-tag">Firebase</span></div></div>
+                    </div>
+                    <div class="project-card fade-in-up">
+                        <div class="project-image"><img src="https://via.placeholder.com/400x300" alt="P3"><div class="project-overlay"><a href="#" class="btn btn-sm">View Demo</a></div></div>
+                        <div class="project-info"><h3>Weather App</h3><p>7-day forecast with interactive maps.</p><div class="project-tech"><span class="tech-tag">JS</span><span class="tech-tag">API</span></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <h2 class="section-title fade-in">Get In Touch</h2>
+                <div class="contact-content">
+                    <form class="contact-form fade-in-left" id="contactForm">
+                        <div class="form-group"><label>Name</label><input type="text" id="name" placeholder="Your name" required></div>
+                        <div class="form-group"><label>Email</label><input type="email" id="email" placeholder="Your email" required></div>
+                        <div class="form-group"><label>Message</label><textarea id="message" rows="5" placeholder="Your message" required></textarea></div>
+                        <button type="submit" class="btn btn-primary">Send Message →</button>
+                    </form>
+                    <div class="contact-info fade-in-right">
+                        <h3>Let's talk!</h3>
+                        <div class="info-items">
+                            <div class="info-item">📧 zuraanaksoleh14@gmail.com</div>
+                            <div class="info-item">📱 +1 234 567 890</div>
+                            <div class="info-item">📍 Jakarta, Indonesia</div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="social-link">GH</a><a href="#" class="social-link">LI</a><a href="#" class="social-link">TW</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALAXY 3D -->
+        <section id="galaxy" class="galaxy-section">
+            <div class="section-container">
+                <h2 class="section-title fade-in">My Galaxy</h2>
+                <p class="galaxy-subtitle fade-in">🖱️ Drag to rotate | Scroll to zoom</p>
+                <div class="galaxy-3d-container" id="galaxyContainer3D"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer-text">&copy; 2024 Ahmad Lutfi. All rights reserved.</p>
+        <p class="footer-tagline">Designed & Built with ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
